@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="src/output.css">
+  <title>Exclusive Website</title>
+</head>
+
+<body>
+
+
+
+  <header>
+
+    <div class="containers">
+
+      <nav class="flex items-center justify-between py-5">
+        <!-- logo  -->
+        <div class="flex gap-2">
+          <img src="images/cartIcosn.png" alt="icons">
+          <h2 class="text-primaryColor font-medium">EcoLiving</h2>
+        </div>
+
+        <!-- Navigation Menu -->
+        <ul class="hidden md:flex gap-3 items-center  ">
+          <li><a href="#" class="text-primaryLight font-medium hover:text-primaryLight">Home</a></li>
+          <li><a href="#" class="text-primaryColor font-medium hover:text-primaryLight">About</a></li>
+          <li><a href="#" class="text-primaryColor font-medium hover:text-primaryLight">Products</a></li>
+          <li><a href="#" class="text-primaryColor font-medium hover:text-primaryLight">Contact</a></li>
+        </ul>
+
+        <!-- Add To cart Button -->
+        <div class="relative flex items-center gap-3 bg-primaryLight px-2 py-2 rounded-lg text-white font-bold">
+          <img src="images/Icon.png" alt="icons">
+          <a href="./src/card.html">Cart</a>
+          <!-- count card items -->
+          <span id="countsAllCard" class="text-yellow-400">0</span>
+        </div>
+
+      </nav>
+
+
+    </div>
+
+  </header>
+
+  <main>
+
+
+    <section>
+      <div class="containers">
+
+        <!-- title and subtitle -->
+        <div class="text-center text-primaryColor space-y-5 pb-10">
+          <h2 class="font-medium text-lg">Our Products</h2>
+          <h2 class="text-primaryLight">Handpicked sustainable essentials for your everyday life</h2>
+        </div>
+
+
+        <!-- cards Area -->
+        <div class="gap-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+
+          <!-- items 1 -->
+          <div
+            class="space-y-5 bg-gray-50 py-3 px-2 rounded-lg transition cursor-pointer duration-300 hover:-translate-y-1">
+            <img src="images/ProductCard-1.png" alt="img" class="rounded-lg mx-auto w-full object-cover">
+
+            <!-- card details -->
+            <div class="space-y-5 pl-3">
+              <div>
+                <h2 class="productName">Bamboo Cutlery Set</h2>
+                <p>Sustainable dining essentials made <br> from organic bamboo</p>
+              </div>
+
+              <div class="space-y-3">
+                <p class="prices text-primaryColor font-semibold text-lg">$14.99</p>
+                <div class="flex gap-2 items-center  bg-primaryLight justify-center py-1.5 px-3 rounded-lg">
+                  <img src="images/cardIcons.png" alt="icons">
+                  <button class=" buttonSall text-white">Add to Cart</button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- items 2 -->
+          <div
+            class="space-y-5 bg-gray-50 py-3 px-2 rounded-lg transition cursor-pointer duration-300 hover:-translate-y-1">
+            <img src="images/ProductCard.png" alt="img" class="rounded-lg mx-auto w-full object-cover">
+
+            <!-- card details -->
+            <div class="space-y-5 pl-3">
+              <div>
+                <h2 class="productName">Reusable Water Bottle</h2>
+                <p>Sustainable dining essentials made <br> from organic bamboo</p>
+              </div>
+
+              <div class="space-y-3">
+                <p class="prices text-primaryColor font-semibold text-lg">$24.29</p>
+                <div class="flex gap-2 items-center  bg-primaryLight justify-center py-1.5 px-3 rounded-lg">
+                  <img src="images/cardIcons.png" alt="icons">
+                  <button class=" buttonSall text-white">Add to Cart</button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- items 3 -->
+          <div
+            class="space-y-5 bg-gray-50 py-3 px-2 rounded-lg transition cursor-pointer duration-300 hover:-translate-y-1">
+            <img src="images/ImageWithFallback (2) 1.png" alt="img" class="rounded-lg mx-auto w-full object-cover">
+
+            <!-- card details -->
+            <div class="space-y-5 pl-3">
+              <div>
+                <h2 class="productName">Organic Cotton Tote</h2>
+                <p>Sustainable dining essentials made <br> from organic bamboo</p>
+              </div>
+
+              <div class="space-y-3">
+                <p class="prices text-primaryColor font-semibold text-lg">$58.89</p>
+                <div class="flex gap-2 items-center  bg-primaryLight justify-center py-1.5 px-3 rounded-lg">
+                  <img src="images/cardIcons.png" alt="icons">
+                  <button class=" buttonSall text-white">Add to Cart</button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- javascript link -->
+  <script type="module" src="Js/card.js"></script>
+  <!-- <script type="module" src="Js/script.js"></script> -->
+
+</body>
+
+</html>

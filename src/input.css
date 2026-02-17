@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primaryColor: #004f3b;
+  --color-primaryLight: #009966;
+  --font-FontPrimary: 'Arimo', sans-serif;
+}
+
+@layer utilities {
+  body {
+    font-family: var(--font-FontPrimary);
+  }
+  .containers {
+    @apply max-w-[1440px] mx-auto px-2 py-2;
+  }
+  .containers2 {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}

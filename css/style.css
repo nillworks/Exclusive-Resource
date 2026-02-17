@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 300px;
+  background: #ecfdf5;
+  padding: 20px;
+  text-align: left;
+  border-radius: 6px;
+}
+
+.title {
+  color: #1a4d2e;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #1a4d2e;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.quantity-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #3cb371;
+  background: transparent;
+  color: #1a4d2e;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.quantity {
+  font-size: 18px;
+}
